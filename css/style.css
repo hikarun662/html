@@ -1,0 +1,500 @@
+@charset "utf-8";
+
+body {margin: 0;padding: 0;color: #171617;}
+
+a { color: #b7a077;}
+
+a img {
+    transition: opacity 0.2s linear;
+}
+
+a:visited { color: #a8a8a8}
+
+a:hover {
+    color: #988564;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover img { opacity: 0.7;}
+
+h1, h2, h3, h4, h5, h6 { margin-top: 0; }
+
+p {
+    margin-top: 0;
+    line-height: 1.6;
+}
+
+img { vertical-align: bottom; }
+
+#main h1 {
+    background-image: url(../images/header_bg.jpg);
+    padding: 30px 30px 30px 20px;
+    font-size: 26px;
+    border-bottom: solid 1px #8b7348
+}
+
+#main h2 {
+    padding: 11px 22px;
+    font-size: 22px;
+    border: solid 1px #b7a077;
+    border-radius: 5px;
+}
+
+#main h3 {
+    padding: 4px 9px 4px 14px;
+    font-size: 18px;
+    border-left: solid 3px #b7a077
+}
+
+
+/* margin : auto 左右中央揃え */
+header {
+    width: 980px;
+    margin: 0 auto;
+}
+
+header h1 {
+    float: left;
+    margin: 5px 0 10px;
+}
+
+header #header_contact {
+    float: right;
+    margin: 35px 0 0;
+}
+
+#global_navi {
+    width: 980px;
+    clear:both;
+    overflow: hidden;
+    margin: 16px auto;
+}
+
+#global_navi ul {
+    list-style: none;
+    margin:0 ;
+    padding: 0;
+}
+
+#global_navi ul li {
+    width: 195px;
+    float: left;
+    margin-right: 1px;
+    text-align: center;
+}
+
+#global_navi ul li a {
+    padding: 16px;
+    display: block;
+    background-color: #352b23;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.2s linear;
+}
+
+#global_navi ul li.current a {
+    background-color: #ff8d46ca;
+}
+
+#global_navi ul li a:hover {
+    background-color: #8c7a5b;
+}
+
+#wrapper {
+    width: 980px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+#main {
+    width: 730px;
+    float: left;
+}
+
+#sidebar {
+    width: 220px;
+    float: right;
+}
+
+#side_banner { margin-bottom: 30px;}
+
+#side_banner h2 {
+    background-color: #716961;
+    color: #fff;
+    padding: 7px;
+    font-size: 14px;
+    text-align: center;
+}
+
+#side_banner ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#side_banner ul li {
+    margin-bottom:10px; 
+}
+
+#side_contact {margin-bottom:30px;}
+
+#side_contact {
+    border: 1px solid #b7a077;
+    color: #7F7259;
+    text-align: center;
+}
+
+#side_contact h2{
+    background-color: #b7a077;
+    color: #FFF;
+    padding: 7px;
+    font-size: 14px;
+}
+
+#side_contact address {
+    font-weight: bold;
+    font-size: 20px;
+    font-style: normal;
+}
+
+#side_contact address img{
+    vertical-align:middle;
+    margin-right: 5px;
+}
+
+footer {
+    background-color: #352b23;
+    text-align: center;
+}
+
+footer #footer_nav {
+    background-color: #efefef;
+    padding: 10px 0;
+}
+
+footer #footer_nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+footer #footer_nav li {
+    display: inline;
+    border-left: solid 1px #aaa;
+    margin-left: 8px;
+    padding-left: 8px;
+    font-size: smaller;
+}
+
+#main_visual {
+    width: 980px;
+    height:440px;
+    margin: 0 auto 48px;
+}
+
+#point figure {
+    float: right;
+    margin: 0 0 0 16px;
+}
+
+#gallery ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#gallery ul li {
+    width: 220px;
+    margin: 0 30px 30px 0;
+    padding: 10px 0;
+    border: solid 1px #ccc;
+    float: left;
+    text-align: center;
+    color: #b7a077;
+    font-weight: bold;
+    box-shadow: 2px 2px 3px rgba(0,0,0,0.1);
+}
+
+/* 3の倍数のアイテムに特定の設定をする処理 */
+#gallery ul li:nth-child(3n) {
+    margin-right: 0;
+}
+/* 全体 */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+/* ヘッダー */
+header {
+  background: linear-gradient(90deg, #ff00cc, #00ffff);
+  padding: 15px;
+  text-align: center;
+}
+
+header img {
+  max-width: 250px;
+}
+
+/* ナビ */
+#global_navi ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+#global_navi li {
+  margin: 0 10px;
+}
+
+#global_navi a {
+  text-decoration: none;
+  background: #ffeb3b;
+  color: #000;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#global_navi a:hover {
+  background: #ff4081;
+  color: #fff;
+}
+
+/* メインビジュアル */
+#main_visual img {
+  width: 100%;
+  filter: saturate(150%) contrast(120%);
+}
+
+/* セクション */
+section {
+  background: #222;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+/* 見出し */
+h2 {
+  color: #00ffff;
+  text-shadow: 2px 2px #ff00cc;
+}
+
+h3 {
+  color: #ffeb3b;
+}
+
+/* 画像 */
+figure img {
+  width: 100%;
+  border-radius: 10px;
+  border: 3px solid #ff00cc;
+}
+
+/* サイドバー */
+#sidebar {
+  background: #111;
+}
+
+/* ボタン */
+.contact_button {
+  background: #00ffff;
+  color: #000;
+  padding: 10px;
+  border-radius: 20px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.contact_button:hover {
+  background: #ff00cc;
+  color: #fff;
+}
+
+/* フッタ */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  color: #aaa;
+}
+body {
+  background: #111 url("images/ink.png") repeat;
+}
+a:hover {
+  transform: scale(1.1);
+}
+
+body {
+  margin: 0;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+
+  background-color: #111;
+  background-image: url("ink1.png"), url("ink2.png");
+  background-position: left top, right bottom;
+  background-repeat: no-repeat;
+  background-size: 300px, 300px;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.6);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  color: #00ffcc;
+  text-shadow: 0 0 15px #00ffcc;
+}
+
+.rule {
+  background: rgba(0,0,0,0.7);
+  border: 2px solid #ff00cc;
+  border-radius: 15px;
+  margin: 20px auto;
+  padding: 20px;
+  width: 70%;
+  box-shadow: 0 0 15px #ff00cc;
+  transition: 0.3s;
+}
+
+.rule:hover {
+  transform: scale(1.05) rotate(-1deg);
+}
+
+h2 {
+  color: #ffcc00;
+}
+
+p {
+  font-size: 18px;
+}
+
+@keyframes inkMove {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.rule {
+  animation: inkMove 1s infinite;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+@keyframes slide {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(50%); }
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  color: white;
+
+ 
+  background:
+    url("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe") no-repeat center/cover,
+    radial-gradient(circle at top, #0f172a, #020617);
+
+  background-blend-mode: overlay;
+}
+body {
+  margin: 0;
+  background: radial-gradient(circle, #000 0%, #1a0033 100%);
+  color: white;
+  font-family: "Arial", sans-serif;
+}
+
+
+@keyframes moveBG {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(-200px, -200px); }
+}
+
+/* メインカード */
+.card {
+  position: relative;
+  margin: 80px auto;
+  width: 80%;
+  max-width: 700px;
+  padding: 40px;
+  text-align: center;
+  border-radius: 25px;
+  background: rgba(0,0,0,0.8);
+  box-shadow: 0 0 50px #ff00cc, 0 0 100px #00ffff;
+}
+
+/* タイトル */
+h1 {
+  font-size: 42px;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #00ffff; }
+  to { text-shadow: 0 0 25px #00ffff, 0 0 50px #00ffff; }
+}
+
+/* テキスト */
+p {
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+/* 強調 */
+.highlight {
+  color: #ffcc00;
+  font-weight: bold;
+  text-shadow: 0 0 10px #ffcc00;
+}
+
+/* ラスボス感 */
+.final {
+  font-size: 28px;
+  color: #ff0033;
+  font-weight: bold;
+  animation: shake 0.5s infinite;
+}
+
+/* 揺れ */
+@keyframes shake {
+  0% { transform: translate(0px); }
+  25% { transform: translate(2px, -2px); }
+  50% { transform: translate(-2px, 2px); }
+  75% { transform: translate(2px, 2px); }
+  100% { transform: translate(0px); }
+}
+
+/* キラキラ */
+.sparkle {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: white;
+  border-radius: 50%;
+  animation: sparkle 2s infinite linear;
+}
+
+@keyframes sparkle {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-200px);
+    opacity: 0;
+  }
+}
